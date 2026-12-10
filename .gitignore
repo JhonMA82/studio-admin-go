@@ -22,3 +22,5 @@ Thumbs.db
 
 studio-admin-go-bin
 storage/*.sqlite
+storage/*.sqlite-shm
+storage/*.sqlite-wal
