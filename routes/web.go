@@ -17,6 +17,7 @@ func Web(route *routing.Router, cfg *config.Config) {
 	route.Get("/dashboard/users", func(r *web.Request) *web.Response { return inertia.Render("Reference/dashboard/users") })
 	route.Get("/dashboard/profile", func(r *web.Request) *web.Response { return inertia.Render("Reference/dashboard/profile") })
 	route.Get("/auth/v1/login", func(r *web.Request) *web.Response { return inertia.Render("Reference/auth/v1/login") })
+	route.Get("/dashboard/theme-studio", func(r *web.Request) *web.Response { return inertia.Render("Reference/dashboard/theme-studio") })
 
 	route.Fallback(func(*web.Request) *web.Response {
 		return web.Abort(http.StatusNotFound)
